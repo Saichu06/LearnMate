@@ -202,14 +202,6 @@ All architecture and code-level docs live in [`documentation/`](documentation/).
 
 ---
 
-## 📌 Phase 1 Scope
-
-| Feature | Status |
-| :--- | :--- |
-| Extension and backend foundation | ✅ Available |
-| Gemini transcript analysis and note generation | 🔜 Phase 2 |
-| PostgreSQL persistence | 🗓️ Future phase |
-| User authentication | 🗓️ Future phase |
 
 The `Repositories`, `Entities`, `Security` and `External-API-Integration` documents describe the current architectural status and design contracts for upcoming phases, without inventing unimplemented code.
 
